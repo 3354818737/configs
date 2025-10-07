@@ -1,0 +1,2 @@
+# configs
+用来存放Springcloud学习过程中统一配置文件的位置
